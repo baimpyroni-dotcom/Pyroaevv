@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marga AEV</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Georgia,serif}
+body{background:#f8f2df;color:#5b4327;overflow:hidden}
+#intro{
+  position:fixed;inset:0;display:flex;justify-content:center;align-items:center;
+  background:url('loading.jpg') center/cover no-repeat;
+}
+.enter-btn{
+  padding:16px 50px;border:none;border-radius:30px;
+  background:#fff3d6;color:#7a5420;font-size:24px;font-weight:bold;
+  box-shadow:0 0 20px rgba(255,210,120,.8);cursor:pointer;
+}
+#main{
+  display:none;min-height:100vh;
+  background:url('bg.jpg') center/cover no-repeat fixed;
+  padding:20px;
+}
+</style>
+</head>
+<body>
+<div id="intro">
+  <button class="enter-btn" onclick="enterSite()">ENTER</button>
+</div>
+
+<audio id="bgm" src="sound.mp3" loop></audio>
+
+<div id="main"></div>
+
+<script>
+function enterSite(){
+  document.getElementById('bgm').play();
+  document.getElementById('intro').style.display='none';
+  document.getElementById('main').style.display='block';
+}
+</script>
+</body>
+</html>
